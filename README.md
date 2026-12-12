@@ -1,26 +1,28 @@
 # Weed Control
 
-Minecraft Java 版資源包，可隱藏草叢、蕨類、花朵等植物，讓地面更容易看清楚。植物仍保留在世界中，各版本隱藏的種類略有不同。
+**English** · [繁體中文（台灣）](README.zh-TW.md) · [简体中文（中国）](README.zh-CN.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md)
 
-## 下載
+A Minecraft Java Edition resource pack that hides grass, ferns, flowers and other plants to make the ground easier to see. The plants remain in the world, and which ones are hidden varies slightly by version.
 
-依遊戲版本選擇一個 ZIP 檔。
+## Download
 
-| 適用版本 | 下載資源包 |
+Choose one ZIP file for your game version.
+
+| Compatible version | Download resource pack |
 | --- | --- |
 | Java 1.6–1.7 | [Weed control - 1.6-1.7.zip](https://raw.githubusercontent.com/ap2332/Weed-control/main/Weed%20control%20-%201.6-1.7.zip) |
 | Java 1.8–1.12 | [Weed control - 1.8-1.12.zip](https://raw.githubusercontent.com/ap2332/Weed-control/main/Weed%20control%20-%201.8-1.12.zip) |
-| 較新版 Java（資源包宣告支援格式 4–104） | [Weed control.zip](https://raw.githubusercontent.com/ap2332/Weed-control/main/Weed%20control.zip) |
+| Newer Java versions (the resource pack declares format support for 4–104) | [Weed control.zip](https://raw.githubusercontent.com/ap2332/Weed-control/main/Weed%20control.zip) |
 
-## 安裝
+## Installation
 
-1. 在 Minecraft 主選單開啟「選項」→「資源包」→「開啟資源包資料夾」。
-2. 將下載的 ZIP 原檔放進資料夾，無須解壓縮。
-3. 回到資源包畫面，啟用 Weed Control。如果同時使用其他植物材質包，將 Weed Control 移到它們上方。
-4. 按「完成」並進入世界，到原本有草叢或花朵的位置查看效果。
+1. In Minecraft's main menu, go to Options → Resource Packs → Open Pack Folder.
+2. Place the downloaded ZIP file in the folder without extracting it.
+3. Return to the resource packs screen and enable Weed Control. If you also use other plant texture packs, move Weed Control above them.
+4. Click Done and enter a world. Check an area that previously had grass or flowers to see the effect.
 
-1.8–1.12 版的 ZIP 使用 `pack_format: 1`，部分遊戲版本可能顯示相容性提示。
+The ZIP for 1.8–1.12 uses `pack_format: 1`; some game versions may show a compatibility warning.
 
-## 授權
+## License
 
-詳見 [LICENSE](LICENSE.md)。
+See [LICENSE](LICENSE.md) for details.
