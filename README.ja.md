@@ -25,6 +25,6 @@
 
 ## ライセンス
 
-詳しくは [LICENSE](LICENSE.md) を参照してください。
+詳しくは [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) を参照してください。
 
-このプロジェクトのオリジナル部分は、[MIT-0 OR 0BSD](LICENSE.md) のいずれかを選んで利用できます。
+このプロジェクトのオリジナル部分は、[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) のいずれかを選んで利用できます。

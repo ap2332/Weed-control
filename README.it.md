@@ -25,6 +25,6 @@ Lo ZIP per 1.8–1.12 usa `pack_format: 1`; alcune versioni del gioco possono mo
 
 ## Licenza
 
-Per i dettagli, consulta [LICENSE](LICENSE.md).
+Per i dettagli, consulta [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md).
 
-Il materiale originale del progetto è distribuito con [MIT-0 OR 0BSD](LICENSE.md), a scelta.
+Il materiale originale del progetto è distribuito con [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md), a scelta.

@@ -25,6 +25,6 @@ Minecraft Java 版資源包，可隱藏草叢、蕨類、花朵等植物，讓�
 
 ## 授權
 
-詳見 [LICENSE](LICENSE.md)。
+詳見 [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)。
 
-本專案的原創內容採雙授權，可擇一使用：[MIT-0 OR 0BSD](LICENSE.md)。
+本專案的原創內容採雙授權，可擇一使用：[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)。

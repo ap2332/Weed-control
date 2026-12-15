@@ -25,6 +25,6 @@
 
 ## 许可证
 
-详情见 [LICENSE](LICENSE.md)。
+详情见 [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)。
 
-本项目的原创内容采用双重许可，你可以任选其一：[MIT-0 OR 0BSD](LICENSE.md)。
+本项目的原创内容采用双重许可，你可以任选其一：[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)。

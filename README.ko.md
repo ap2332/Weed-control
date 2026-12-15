@@ -25,6 +25,6 @@
 
 ## 라이선스
 
-자세한 내용은 [LICENSE](LICENSE.md)를 참조하세요.
+자세한 내용은 [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)를 참조하세요.
 
-프로젝트의 자체 제작 부분에는 [MIT-0 OR 0BSD](LICENSE.md) 중 하나를 선택해 적용할 수 있습니다.
+프로젝트의 자체 제작 부분에는 [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) 중 하나를 선택해 적용할 수 있습니다.
