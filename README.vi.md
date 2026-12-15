@@ -26,3 +26,5 @@ Tệp ZIP cho 1.8–1.12 dùng `pack_format: 1`; một số bản trò chơi có
 ## Giấy phép
 
 Xem [LICENSE](LICENSE.md) để biết chi tiết.
+
+Nội dung gốc của dự án được cấp phép theo một trong hai giấy phép: [MIT-0 OR 0BSD](LICENSE.md).

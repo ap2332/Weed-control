@@ -26,3 +26,5 @@ Oyun sürümünüze uygun bir ZIP dosyası seçin.
 ## Lisans
 
 Ayrıntılar için [LICENSE](LICENSE.md) dosyasına bakın.
+
+Projenin özgün içeriği için [MIT-0 OR 0BSD](LICENSE.md) lisanslarından birini seçebilirsiniz.

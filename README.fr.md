@@ -26,3 +26,5 @@ Le ZIP prévu pour les versions 1.8 à 1.12 utilise `pack_format: 1` ; certaines
 ## Licence
 
 Voir [LICENSE](LICENSE.md) pour plus de détails.
+
+Le contenu original du projet est proposé sous [MIT-0 OR 0BSD](LICENSE.md), au choix.

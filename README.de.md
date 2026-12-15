@@ -26,3 +26,5 @@ Die ZIP-Datei für 1.8–1.12 verwendet `pack_format: 1`; einige Spielversionen 
 ## Lizenz
 
 Einzelheiten stehen in [LICENSE](LICENSE.md).
+
+Die eigenen Projektinhalte stehen wahlweise unter [MIT-0 OR 0BSD](LICENSE.md).

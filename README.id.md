@@ -26,3 +26,5 @@ Berkas ZIP untuk 1.8–1.12 menggunakan `pack_format: 1`; beberapa versi gim mun
 ## Lisensi
 
 Lihat [LICENSE](LICENSE.md) untuk detailnya.
+
+Materi asli proyek ini dilisensikan dengan pilihan [MIT-0 OR 0BSD](LICENSE.md).
