@@ -2,7 +2,7 @@
 
 **English** · [繁體中文（台灣）](README.zh-TW.md) · [简体中文（中国）](README.zh-CN.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md)
 
-A Minecraft Java Edition resource pack that hides grass, ferns, flowers and other plants to make the ground easier to see. The plants remain in the world, and which ones are hidden varies slightly by version.
+Weed Control is a resource pack for Minecraft Java Edition. It hides grass, ferns, flowers and other plants. This makes the ground easier to see. The plants stay in the world. The types of plants that the pack hides vary slightly with the game version.
 
 ## Download
 
@@ -16,12 +16,17 @@ Choose one ZIP file for your game version.
 
 ## Installation
 
-1. In Minecraft's main menu, go to Options → Resource Packs → Open Pack Folder.
-2. Place the downloaded ZIP file in the folder without extracting it.
-3. Return to the resource packs screen and enable Weed Control. If you also use other plant texture packs, move Weed Control above them.
-4. Click Done and enter a world. Check an area that previously had grass or flowers to see the effect.
+1. In Minecraft's main menu, select Options → Resource Packs → Open Pack Folder.
+2. Put the downloaded ZIP file in the folder.
+3. Do not extract the ZIP file.
+4. Return to the resource packs screen.
+5. Enable Weed Control.
+6. If you use other plant texture packs, move Weed Control above them.
+7. Click Done.
+8. Enter a world.
+9. Examine an area that had grass or flowers before.
 
-The ZIP for 1.8–1.12 uses `pack_format: 1`; some game versions may show a compatibility warning.
+The ZIP for versions 1.8–1.12 uses `pack_format: 1`. Some game versions can show a compatibility warning.
 
 ## License
 

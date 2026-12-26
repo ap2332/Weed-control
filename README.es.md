@@ -18,8 +18,12 @@ Elige un archivo ZIP según la versión del juego.
 
 1. En el menú principal de Minecraft, abre Opciones → Paquetes de recursos → Abrir carpeta de paquetes.
 2. Coloca el ZIP descargado en la carpeta sin descomprimirlo.
-3. Vuelve a la pantalla de paquetes de recursos y activa Weed Control. Si usas otros paquetes de texturas de plantas, mueve Weed Control por encima de ellos.
-4. Pulsa Hecho y entra en un mundo. Ve a un lugar donde antes había hierba o flores para comprobar el resultado.
+3. Vuelve a la pantalla de paquetes de recursos.
+4. Activa Weed Control.
+5. Si usas otros paquetes de texturas de plantas, mueve Weed Control por encima de ellos.
+6. Pulsa Hecho.
+7. Entra en un mundo.
+8. Ve a un lugar donde antes había hierba o flores para comprobar el resultado.
 
 El ZIP para 1.8–1.12 usa `pack_format: 1`; algunas versiones del juego pueden mostrar un aviso de compatibilidad.
 
@@ -28,3 +32,5 @@ El ZIP para 1.8–1.12 usa `pack_format: 1`; algunas versiones del juego pueden 
 Consulta [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) para más detalles.
 
 El material original del proyecto se ofrece bajo [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md), a tu elección.
+
+Esta licencia dual solo se aplica al material original que https://github.com/ap2332 tiene derecho a licenciar. El código, los datos, los recursos y los avisos de terceros conservan sus condiciones vigentes.

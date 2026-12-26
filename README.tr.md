@@ -18,8 +18,12 @@ Oyun sürümünüze uygun bir ZIP dosyası seçin.
 
 1. Minecraft ana menüsünde Seçenekler → Kaynak Paketleri → Paket Klasörünü Aç yolunu izleyin.
 2. İndirdiğiniz ZIP dosyasını çıkarmadan klasöre yerleştirin.
-3. Kaynak paketleri ekranına dönüp Weed Control’ü etkinleştirin. Başka bitki doku paketleri de kullanıyorsanız Weed Control’ü onların üzerine taşıyın.
-4. Bitti’ye tıklayın ve bir dünyaya girin. Etkiyi görmek için önceden çim veya çiçek bulunan bir yere bakın.
+3. Kaynak paketleri ekranına dönün.
+4. Weed Control’ü etkinleştirin.
+5. Başka bitki doku paketleri kullanıyorsanız Weed Control’ü onların üstüne taşıyın.
+6. Bitti’ye tıklayın.
+7. Bir dünyaya girin.
+8. Daha önce çim veya çiçek bulunan bir yerde sonucu kontrol edin.
 
 1.8–1.12 için ZIP dosyası `pack_format: 1` kullanır; oyunun bazı sürümleri uyumluluk uyarısı gösterebilir.
 
@@ -28,3 +32,5 @@ Oyun sürümünüze uygun bir ZIP dosyası seçin.
 Ayrıntılar için [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) dosyasına bakın.
 
 Projenin özgün içeriği için [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) lisanslarından birini seçebilirsiniz.
+
+Bu çift lisans yalnızca https://github.com/ap2332 adresinin lisanslama hakkına sahip olduğu özgün içerik için geçerlidir. Üçüncü taraf kodları, verileri, varlıkları ve bildirimleri mevcut koşullarını korur.

@@ -18,8 +18,12 @@ Chọn một tệp ZIP tương ứng với phiên bản trò chơi.
 
 1. Trong menu chính của Minecraft, chọn Tùy chọn → Gói tài nguyên → Mở thư mục gói.
 2. Đặt tệp ZIP đã tải vào thư mục, không cần giải nén.
-3. Quay lại màn hình gói tài nguyên và bật Weed Control. Nếu bạn dùng thêm các gói kết cấu thực vật khác, hãy đưa Weed Control lên trên các gói đó.
-4. Nhấn Xong và vào một thế giới. Đến nơi trước đây có cỏ hoặc hoa để xem kết quả.
+3. Quay lại màn hình gói tài nguyên.
+4. Bật Weed Control.
+5. Nếu bạn dùng thêm các gói kết cấu thực vật khác, hãy đưa Weed Control lên trên các gói đó.
+6. Nhấn Xong.
+7. Vào một thế giới.
+8. Đến nơi trước đây có cỏ hoặc hoa để xem kết quả.
 
 Tệp ZIP cho 1.8–1.12 dùng `pack_format: 1`; một số bản trò chơi có thể hiển thị cảnh báo tương thích.
 
@@ -28,3 +32,5 @@ Tệp ZIP cho 1.8–1.12 dùng `pack_format: 1`; một số bản trò chơi có
 Xem [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) để biết chi tiết.
 
 Nội dung gốc của dự án được cấp phép theo một trong hai giấy phép: [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md).
+
+Hai giấy phép chỉ áp dụng cho nội dung gốc mà https://github.com/ap2332 có quyền cấp phép. Mã, dữ liệu, tài nguyên và thông báo của bên thứ ba vẫn tuân theo các điều khoản hiện hành.

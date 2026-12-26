@@ -18,8 +18,12 @@ Pilih satu berkas ZIP sesuai versi gim Anda.
 
 1. Di menu utama Minecraft, buka Opsi → Paket Sumber Daya → Buka Folder Paket.
 2. Letakkan berkas ZIP yang diunduh di folder tersebut tanpa mengekstraknya.
-3. Kembali ke layar paket sumber daya dan aktifkan Weed Control. Jika Anda juga memakai paket tekstur tanaman lain, pindahkan Weed Control ke atas paket-paket tersebut.
-4. Klik Selesai dan masuk ke sebuah dunia. Periksa tempat yang sebelumnya ditumbuhi rumput atau bunga untuk melihat hasilnya.
+3. Kembali ke layar paket sumber daya.
+4. Aktifkan Weed Control.
+5. Jika Anda juga memakai paket tekstur tanaman lain, pindahkan Weed Control ke atas paket-paket tersebut.
+6. Klik Selesai.
+7. Masuk ke sebuah dunia.
+8. Periksa tempat yang sebelumnya ditumbuhi rumput atau bunga untuk melihat hasilnya.
 
 Berkas ZIP untuk 1.8–1.12 menggunakan `pack_format: 1`; beberapa versi gim mungkin menampilkan peringatan kompatibilitas.
 
@@ -28,3 +32,5 @@ Berkas ZIP untuk 1.8–1.12 menggunakan `pack_format: 1`; beberapa versi gim mun
 Lihat [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) untuk detailnya.
 
 Materi asli proyek ini dilisensikan dengan pilihan [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md).
+
+Lisensi ganda ini hanya berlaku untuk materi asli yang berhak dilisensikan oleh https://github.com/ap2332. Kode, data, aset, dan pemberitahuan pihak ketiga tetap tunduk pada ketentuan yang berlaku.
